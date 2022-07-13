@@ -6,10 +6,10 @@
 - frontend github actions test 레포: https://github.com/bsideproject/11-02-frontend/tree/test/github-action
 
 ## **Github Actions 를 활용한 CI/CD 구조** 
-- github actions 을 활용한 CI/CD 의 전체적인 flow
+### github actions 을 활용한 CI/CD 의 전체적인 flow
 <img width="974" alt="image" src="https://user-images.githubusercontent.com/49400477/175823083-264b1ec5-8872-4ed2-853c-5f85a669cb3d.png">
 
-## **위 플로우를 실행시키기 위한 yml 파일 구조** 
+### **위 플로우를 실행시키기 위한 yml 파일 구조** 
 ```
 - 코드 변화 감지(트리거 역할)
  
