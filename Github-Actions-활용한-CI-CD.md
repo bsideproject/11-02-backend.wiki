@@ -1,15 +1,15 @@
-**Github Actions?** 
+# **Github Actions?** 
 - github actions 란 github 에서 제공하는 CI/CD 를 편리하게 구축할 수 있도록 도와주는 서비스 
 - 자세한 내용: https://www.daleseo.com/github-actions-basics/
 - 문서: https://docs.github.com/en/actions
 - backend github actions test 레포: https://github.com/Kimakjun/github-action-test
 - frontend github actions test 레포: https://github.com/bsideproject/11-02-frontend/tree/test/github-action
 
-**Github Actions 를 활용한 CI/CD 구조** 
+## **Github Actions 를 활용한 CI/CD 구조** 
 - github actions 을 활용한 CI/CD 의 전체적인 flow
 <img width="974" alt="image" src="https://user-images.githubusercontent.com/49400477/175823083-264b1ec5-8872-4ed2-853c-5f85a669cb3d.png">
 
-**위 플로우를 실행시키기 위한 yml 파일 구조** 
+## **위 플로우를 실행시키기 위한 yml 파일 구조** 
 ```
 - 코드 변화 감지(트리거 역할)
  
@@ -23,19 +23,19 @@
     - deploy 를 위한 step 들 
 ```
 
-**Actions?** 
+## **Actions?** 
   - Github Actions 반복 단계를 재사용하기 용이하도록 제공되는 일종의 작업 공유 메커니즘. 젠킨스로 치면 유용한 플러그인 같은 것.
 해당 테스트에서도 여러 actions 를 사용. 
     - actions/checkout@v3: 깃헙 레포에 소스코드를 Github Actions 실행환경으로 가져오기 위한 actions
     - actions/setup-java@v2: Github Actions 실행환경에 자바를 설치해주는 actions
     - docker/login-action@v1: 도커 hub 에 로그인하기위한 actions
   
-**Github Actions Runners?**
+## **Github Actions Runners?**
   - GitHub Actions workflow으로부터 job을 실행시켜주는 어플리케이션이다. 위 **테스트에서는 deploy 작업을 실행시켜주도록 NCP 서버를 Runner 로 등록**하였다. 배포작업를 NCP 서버(Runner)에서 실행하도록 하여 어플리케이션을 실행시킨다. 
   - Runner 로 등록된 NCP 서버는 GitHub Actions workflow 를 listen 하고 있다가 job 을 진행할 환경이 자신이라면(runs-on) 
   해당 job 의 step 들을 자신의 서버에서 실행시킨다. 
    
-**전체 코드** 
+## **전체 코드** 
 ```
 name: CI
 
@@ -111,7 +111,7 @@ jobs:
 ```
 
 
-**테스트** 
+## **테스트** 
   - **소스 코드 Push 이후 자동으로 빌드 배포 진행**
     <img width="899" alt="image" src="https://user-images.githubusercontent.com/49400477/175824471-5fdd3518-2e5b-4b45-9c83-772de8ae486d.png">
     <img width="1193" alt="image" src="https://user-images.githubusercontent.com/49400477/175825120-0f315f14-50ea-4730-a301-989fd7a31df3.png">
