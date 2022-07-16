@@ -15,8 +15,10 @@
 
 
 * Header Authorization 설정
-<img width="1358" alt="스크린샷 2022-07-16 오후 4 48 03" src="https://user-images.githubusercontent.com/64948881/179345865-36252eae-66d1-4c7f-896b-123db3f7a0cb.png">
-<img width="638" alt="스크린샷 2022-07-16 오후 4 48 52" src="https://user-images.githubusercontent.com/64948881/179345874-dd62e60b-8f9a-4077-a8f4-d5d9cd05a72a.png">
+<img width="1358" alt="스크린샷 2022-07-16 오후 4 48 03" src="https://user-images.githubusercontent.com/64948881/179345865-36252eae-66d1-4c7f-896b-1
+<img width="713" alt="스크린샷 2022-07-16 오후 5 09 18" src="https://user-images.githubusercontent.com/64948881/179346479-19604a0b-6218-4ecd-9cb7-1c308a3f7812.png">
+23db3f7a0cb.png">
+
 
 1. 상단의 Authorize 버튼 클릭
 2. Login Response Access_token Bearer 붙인 뒤 설정 ex) Bearer {Access_token}
