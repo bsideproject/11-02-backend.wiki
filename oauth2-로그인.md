@@ -9,7 +9,7 @@
 **구글 예시**   
 1. 구글 소셜 로그인 요청   
 2. 백엔드로 GET “/oauth2/authorization/{provider-id}?redirect_uri=http://localhost:3000/oauth/redirect”으로 OAuth 인가 요청(redirect_uri 변경 가능)   
- [예시 index.html](https://github.com/bsideproject/11-02-backend/blob/feature/oauth-login/src/main/resources/static/index.html)
+ [예시 index.html](https://github.com/bsideproject/11-02-backend/blob/develop/src/main/resources/static/index.html)
 3. Authorization Code 인증을 할 수 있도록 리다이렉트 (Redirect: GET “https://oauth.google.com/oauth2.0/authorize?…”)   
 4. 리다이렉트 화면에서 구글 서비스에 로그인   
 5. 로그인이 완료된 후, Athorization server로부터 백엔드로 Authorization 코드 응답   
